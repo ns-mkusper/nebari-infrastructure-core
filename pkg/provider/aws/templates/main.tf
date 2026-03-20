@@ -1,5 +1,5 @@
 module "eks_cluster" {
-  source = "git::https://github.com/nebari-dev/terraform-aws-eks-cluster.git?ref=feature/longhorn-sg-rules"
+  source = "git::https://github.com/ns-mkusper/terraform-aws-eks-cluster.git?ref=fix/use-forked-eks-module"
 
   project_name                             = var.project_name
   tags                                     = var.tags
